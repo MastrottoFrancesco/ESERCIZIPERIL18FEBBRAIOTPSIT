@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.28)
+project(Esercizio1_FrancescoMastrotto_4AII_18Febbraiio)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(Esercizio1_FrancescoMastrotto_4AII_18Febbraiio main.cpp)
